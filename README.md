@@ -7,15 +7,20 @@ Works with **Claude / Claude Code, Antigravity, and any AI agent** that supports
 
 ---
 
-## 🔒 This is a paid product — 本仓库为展示页
+## Start Free First · 先免费体验与自测（免登录 / 开源工具）
 
-本仓库只作产品展示，**不包含完整内容**。完整版为付费产品：
+1. **Free Interactive Web Assessment · 免登录在线六维决策与现金跑道自测：**
+   👉 **[Run the 3-Minute Interactive Assessment on UseTheLever](https://usethelever.com/wdi/)**（在线测算现金流安全垫、六维约束与红线预警，无需注册）
+2. **Free Open-Source MCP Server (MIT) · 免费开源 MCP 决策引擎：**
+   👉 **[`alicexixi85/wdi-decision-mcp` (MIT License)](https://github.com/alicexixi85/wdi-decision-mcp)**（零依赖本地 Python MCP Server，可在 Claude Desktop / Cursor / Antigravity 中直接调用确定性跑道压力测试与证据分级）
+3. **Free Worksheet & Full Case Samples in This Repo · 本仓内置免费清单与完整样板：**
+   - [7-Minute Six-Constraint Checklist · 中英双语六维约束清单](FREE-DECISION-CHECKLIST.md)
+   - 完整人物与剧本样板：[Sara Blakely](cases/sara_blakely.yaml) · [董明珠](cases/dong_mingzhu.yaml) · [Career Transition 职业转轨](playbooks/career_transition.md) · [高薪高压 vs 稳定降薪决策卡](samples/decision_card_sample.md)
 
-- **价格 / Price:** US$35 one-time（一次性付费）
-- **Gumroad 购买 / Buy on Gumroad:** [Women's Decision Intelligence · US$35 one-time](https://dejunchen770231.gumroad.com/l/wdi-womens-decision-intelligence?utm_source=github&utm_medium=readme&utm_campaign=wdi_gumroad_launch_20261026)
-- **Agensi 购买 / Also available on Agensi:** [Women's Decision Intelligence](https://agensi.io/creators/xixi)
-- 购买后获得完整可安装包，在自己的 AI Agent 中直接提问即可激活决策工作流。
-- 未经授权，禁止复制、修改、分发或商用本产品任何内容（见 [LICENSE](LICENSE)）。
+### Full Commercial Edition · 完整 75 文件双语智库包（WDI v2.4.3）
+需要完整 22 份全景女性案例库、7 套战略推演 Playbooks、20 张双语决策场景卡与 70 张地区制度事实卡，可获取完整可安装包：
+- **Gumroad（US$35 一次性买断）：** [Women's Decision Intelligence · US$35 one-time](https://dejunchen770231.gumroad.com/l/wdi-womens-decision-intelligence?utm_source=github&utm_medium=readme&utm_campaign=wdi_gumroad_launch_20261026)
+- **Agensi：** [Women's Decision Intelligence on Agensi](https://agensi.io/creators/xixi)
 
 ---
 
