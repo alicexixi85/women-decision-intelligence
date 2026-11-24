@@ -1,4 +1,9 @@
 # A 7-Minute Reality Check for Big Decisions
+
+> **Prefer an interactive calculator?** Run the free browser version (no sign-in) at **[usethelever.com/wdi](https://usethelever.com/wdi/)** or install the free MIT MCP server **[`alicexixi85/wdi-decision-mcp`](https://github.com/alicexixi85/wdi-decision-mcp)**.
+>
+> **更喜欢在线自动测算？** 可直接使用免登录网页版 **[usethelever.com/wdi](https://usethelever.com/wdi/)** 或免费开源插件 **[`alicexixi85/wdi-decision-mcp`](https://github.com/alicexixi85/wdi-decision-mcp)**。
+
 # 人生重大选择：7分钟现实约束检查表
 
 **Free, reusable worksheet / 免费可复用清单**  
