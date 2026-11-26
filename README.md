@@ -1,5 +1,7 @@
 # Women Decision Intelligence · 女性高成就者决策智库
 
+🌐 **English / 双语总览** | **[🇨🇳 国内用户直达 · 支付宝 AI 付纯中文完整版（无需外币卡）](README_ZH.md)**
+
 > **An AI agent skill for real-world decision support, built on panoramic life cases of women high-achievers.**
 > 基于女性高成就者全景人生案例的 AI 决策智能 Skill：不默认男性成功路径可迁移，把生育窗口、照护责任、资本偏见、年龄与社会评价等女性特有结构性变量单独建模，输出严谨、可迁移、带风险边界的决策推演。
 
@@ -17,9 +19,10 @@ Works with **Claude / Claude Code, Antigravity, and any AI agent** that supports
    - [7-Minute Six-Constraint Checklist · 中英双语六维约束清单](FREE-DECISION-CHECKLIST.md)
    - 完整人物与剧本样板：[Sara Blakely](cases/sara_blakely.yaml) · [董明珠](cases/dong_mingzhu.yaml) · [Career Transition 职业转轨](playbooks/career_transition.md) · [高薪高压 vs 稳定降薪决策卡](samples/decision_card_sample.md)
 
-### Full Commercial Edition · 完整 75 文件双语智库包（WDI v2.4.3）
-需要完整 22 份全景女性案例库、7 套战略推演 Playbooks、20 张双语决策场景卡与 70 张地区制度事实卡，可获取完整可安装包：
-- **Gumroad（US$35 一次性买断）：** [Women's Decision Intelligence · US$35 one-time](https://dejunchen770231.gumroad.com/l/wdi-womens-decision-intelligence?utm_source=github&utm_medium=readme&utm_campaign=wdi_gumroad_launch_20261026)
+### Full Commercial Edition · 完整 75 文件离线智库包
+需要完整 22 份全景女性案例库、7 套行动手册、20 套现实决策场景卡与 70 张地区制度事实卡，可按支付习惯任选入口：
+- **🇨🇳 国内支付宝直接买断（纯中文国内版 v2.5，适配豆包 / DeepSeek / Kimi，无需外币卡）：** [**支付宝 AI 付 ·《辞职买房借钱怕吃亏？30秒算清退路》**](https://skillpay.alipay.com/public/junbo-skills)
+- **🌍 海外美元购买（Gumroad · US$35 one-time）：** [Women's Decision Intelligence · US$35 one-time](https://dejunchen770231.gumroad.com/l/wdi-womens-decision-intelligence?utm_source=github&utm_medium=readme&utm_campaign=wdi_gumroad_launch_20261026)
 - **Agensi：** [Women's Decision Intelligence on Agensi](https://agensi.io/creators/xixi)
 
 ---
@@ -133,11 +136,10 @@ Layer 1: Female Case Knowledge Base（全景真实人物 YAML 档案）
 
 ## Get the full version · 购买完整版
 
-👉 **[Buy WDI on Gumroad — US$35 one-time | 在 Gumroad 购买 WDI](https://dejunchen770231.gumroad.com/l/wdi-womens-decision-intelligence?utm_source=github&utm_medium=readme&utm_campaign=wdi_gumroad_launch_20261026)**
+- 🇨🇳 **[国内支付宝直接买断（纯中文国内版 v2.5）· 支付宝 AI 付 SkillPay 公开货架](https://skillpay.alipay.com/public/junbo-skills)**（搜索或进入货架选《辞职买房借钱怕吃亏？30秒算清退路》，适配豆包 / DeepSeek / Kimi 等国内 AI 工具）
+- 🌍 **[Buy WDI on Gumroad — US$35 one-time](https://dejunchen770231.gumroad.com/l/wdi-womens-decision-intelligence?utm_source=github&utm_medium=readme&utm_campaign=wdi_gumroad_launch_20261026)** | Also available on [Agensi](https://agensi.io/creators/xixi).
 
-Also available on [Agensi](https://agensi.io/creators/xixi) / 同时在 Agensi 销售。
-
-一次性付费 · 含完整 Skill、22 案例库、框架、playbooks、双语决策卡与 70 张地区事实卡 · 适用于 Claude / Claude Code / Antigravity 及任何支持 skill 文件的 AI Agent。
+一次性付费 · 含完整 75 文件离线包（22 案例库、6 框架、7 手册、20 套现实决策卡、25 例普通女性困境与 70 张地区事实卡）· 适用于豆包 / DeepSeek / Kimi / Claude / Cursor 及支持 Skill 规范的 AI 工具。
 
 ## License · 协议
 
